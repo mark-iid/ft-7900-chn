@@ -1,0 +1,6 @@
+# Your radio's dumps hold its factory data: keep them out of the repo.
+backups/
+*.bin
+*.img
+.venv/
+__pycache__/
